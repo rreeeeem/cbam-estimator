@@ -1,0 +1,83 @@
+{
+  "product": "Indian rebar",
+  "cn_code": "7214 20 00",
+  "constants": {
+    "india_default_total": {
+      "value": 4.270,
+      "unit": "tCO2e per tonne",
+      "route": "C",
+      "source": "Reg 2026/1740, p. 581/1913",
+      "as_of": "2026-12-18",
+      "verified": true
+    },
+    "other_countries_default_total": {
+      "value": 3.996,
+      "unit": "tCO2e per tonne",
+      "route": "C",
+      "source": "Reg 2026/1740, p. 1854/1913",
+      "as_of": "2026-12-18",
+      "verified": true
+    },
+    "markup": {
+      "value": {
+        "2026": 0.10,
+        "2027": 0.20,
+        "2028": 0.30
+      },
+      "source": "Reg 2026/1740, Annex I, p. 4/1913",
+      "as_of": "2026-12-18",
+      "verified": true
+    },
+    "benchmark_route_C_column_B": {
+      "value": 1.364,
+      "source": "Reg 2025/2620, Annex 5.3, p. 25/65",
+      "as_of": "2026-12-18",
+      "verified": true,
+      "note": "estimate, to be reviewed for 2027"
+    },
+    "cscf": {
+      "value": {
+        "2026": 1.0
+      },
+      "source": "Decision 2026/1862, Art. 1",
+      "as_of": "2026-12-18",
+      "verified": true
+    },
+    "cbam_factor": {
+      "value": {
+        "2026": 0.975,
+        "2027": 0.95
+      },
+      "source": "Commission Guidance No. 4, Table 2-1, p. 13",
+      "as_of": "2026-12-18",
+      "verified": true,
+      "note": "guidance, not the legal text (Directive 2003/87/EC Art. 10a(1a))"
+    },
+    "certificate_price_eur": {
+      "Q1": {
+        "value": 75.36,
+        "source": "Commission price page",
+        "as_of": null,
+        "verified": false
+      },
+      "Q2": {
+        "value": 75.28,
+        "source": "Commission price page",
+        "as_of": null,
+        "verified": false
+      },
+      "Q3": {
+        "value": 82.32,
+        "source": "Commission price page",
+        "as_of": "2026-12-18",
+        "verified": true
+      },
+      "Q4": {
+        "value": null,
+        "source": "Commission price page",
+        "as_of": null,
+        "verified": false
+      }
+    }
+  }
+}
