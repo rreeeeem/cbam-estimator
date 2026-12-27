@@ -57,14 +57,14 @@
       "Q1": {
         "value": 75.36,
         "source": "Commission price page",
-        "as_of": null,
-        "verified": false
+        "as_of": "2026-12-27",
+        "verified": true
       },
       "Q2": {
         "value": 75.28,
         "source": "Commission price page",
-        "as_of": null,
-        "verified": false
+        "as_of": "2026-12-27",
+        "verified": true
       },
       "Q3": {
         "value": 82.32,
