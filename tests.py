@@ -26,6 +26,16 @@ def test_cost_per_tonne_2026_q4_raises():
         raise AssertionError("Expected ValueError for Q4")
 
 
+def test_cost_per_tonne_2027_q1_raises():
+    # A 2027 import must never reuse the 2026 Q1 price: no 2027-Q1 price exists yet.
+    try:
+        calc.cost_per_tonne(2027, "Q1")
+    except ValueError as exc:
+        assert "2027-Q1" in str(exc), f"Expected '2027-Q1' in error message, got: {exc}"
+    else:
+        raise AssertionError("Expected ValueError for 2027 Q1")
+
+
 def test_net_certificates_2027_raises_cscf():
     try:
         calc.net_certificates_per_tonne(2027)
@@ -58,6 +68,7 @@ if __name__ == "__main__":
         test_net_certificates_2026,
         test_cost_per_tonne_2026_quarters,
         test_cost_per_tonne_2026_q4_raises,
+        test_cost_per_tonne_2027_q1_raises,
         test_net_certificates_2027_raises_cscf,
         test_net_certificates_2030_raises,
         test_cbam_factor_override_2026,
