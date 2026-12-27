@@ -54,25 +54,25 @@
       "note": "guidance, not the legal text (Directive 2003/87/EC Art. 10a(1a))"
     },
     "certificate_price_eur": {
-      "Q1": {
+      "2026-Q1": {
         "value": 75.36,
         "source": "Commission price page",
         "as_of": "2026-12-27",
         "verified": true
       },
-      "Q2": {
+      "2026-Q2": {
         "value": 75.28,
         "source": "Commission price page",
         "as_of": "2026-12-27",
         "verified": true
       },
-      "Q3": {
+      "2026-Q3": {
         "value": 82.32,
         "source": "Commission price page",
         "as_of": "2026-12-18",
         "verified": true
       },
-      "Q4": {
+      "2026-Q4": {
         "value": null,
         "source": "Commission price page",
         "as_of": null,

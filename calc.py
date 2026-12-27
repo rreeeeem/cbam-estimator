@@ -102,7 +102,7 @@ def cost_per_tonne(year, quarter):
     if not isinstance(constants, dict):
         raise ValueError("Missing 'constants' section in data.json.")
 
-    quarter_key = str(quarter)
+    quarter_key = f"{year}-{quarter}"
 
     prices = constants.get("certificate_price_eur")
     if not isinstance(prices, dict):
