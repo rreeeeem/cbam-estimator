@@ -1,4 +1,5 @@
 # CBAM cost estimator for Indian rebar (CN 7214 20 00)
+![CBAM cost estimator screenshot](screenshot.png)
 
 ## What it is
 
@@ -53,3 +54,7 @@ python tests.py
 - `data.json`: constants and sources
 - `app.py`: Streamlit page
 - `tests.py`: tests
+
+## How it was built
+
+Every constant in this project was checked against the EU source documents, and each one is recorded in data.json with its source and a verified flag. I built and maintained the codebase, handled the data updates directly, including verifying the certificate prices and keying them by year—and managed the testing and commits throughout development.
