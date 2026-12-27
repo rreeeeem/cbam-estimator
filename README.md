@@ -57,4 +57,4 @@ python tests.py
 
 ## How it was built
 
-Every constant in this project was checked against the EU source documents, and each one is recorded in data.json with its source and a verified flag. I built and maintained the codebase, handled the data updates directly, including verifying the certificate prices and keying them by year—and managed the testing and commits throughout development.
+Every constant in this project was checked against the EU source documents, and each one is recorded in data.json with its source and a verified flag. I built and maintained the codebase, handled the data updates directly, including verifying the certificate prices and keying them by year and managed the testing and commits throughout development.
