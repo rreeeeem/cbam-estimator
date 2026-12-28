@@ -45,6 +45,7 @@ if st.button("Calculate"):
                 "value": item["value"],
                 "source": item["source"],
                 "verified": item["verified"],
+                "note": item.get("note"),
             }
             for item in inputs_used
         ]
