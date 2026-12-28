@@ -36,13 +36,10 @@ def test_cost_per_tonne_2027_q1_raises():
         raise AssertionError("Expected ValueError for 2027 Q1")
 
 
-def test_net_certificates_2027_raises_cscf():
-    try:
-        calc.net_certificates_per_tonne(2027)
-    except ValueError as exc:
-        assert "cscf" in str(exc), f"Expected 'cscf' in error message, got: {exc}"
-    else:
-        raise AssertionError("Expected ValueError for 2027")
+def test_net_certificates_2027():
+    # 2027: 4.270 * (1 + 0.20) - 0.95 * 1.0 * 1.364 = 5.124 - 1.2958 = 3.8282
+    result = calc.net_certificates_per_tonne(2027)["net"]
+    assert math.isclose(result, 3.8282, abs_tol=0.0001), f"Expected 3.8282, got {result}"
 
 
 def test_net_certificates_2030_raises():
@@ -69,7 +66,7 @@ if __name__ == "__main__":
         test_cost_per_tonne_2026_quarters,
         test_cost_per_tonne_2026_q4_raises,
         test_cost_per_tonne_2027_q1_raises,
-        test_net_certificates_2027_raises_cscf,
+        test_net_certificates_2027,
         test_net_certificates_2030_raises,
         test_cbam_factor_override_2026,
     ]

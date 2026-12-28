@@ -35,14 +35,15 @@
       "verified": true,
       "note": "estimate, to be reviewed for 2027"
     },
-    "cscf": {
-      "value": {
-        "2026": 1.0
-      },
-      "source": "Decision 2026/1862, Art. 1",
-      "as_of": "2026-12-18",
-      "verified": true
-    },
+ "cscf": {
+  "value": {
+    "2026": 1.0,
+    "2027": 1.0
+  },
+  "source": "Decision 2026/1862, Art. 1",
+  "as_of": "2026-12-18",
+  "verified": true
+},
     "cbam_factor": {
       "value": {
         "2026": 0.975,
