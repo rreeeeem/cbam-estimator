@@ -61,30 +61,35 @@ def net_certificates_per_tonne(year):
             "value": india_default_total,
             "source": india_entry.get("source"),
             "verified": india_entry.get("verified"),
+            "note": india_entry.get("note"),
         },
         {
             "name": f"markup[{year_key}]",
             "value": markup_value,
             "source": markup_entry.get("source"),
             "verified": markup_entry.get("verified"),
+            "note": markup_entry.get("note"),
         },
         {
             "name": f"cbam_factor[{year_key}]",
             "value": cbam_factor_value,
             "source": cbam_factor_entry.get("source"),
             "verified": cbam_factor_entry.get("verified"),
+            "note": cbam_factor_entry.get("note"),
         },
         {
             "name": f"cscf[{year_key}]",
             "value": cscf_value,
             "source": cscf_entry.get("source"),
             "verified": cscf_entry.get("verified"),
+            "note": cscf_entry.get("note"),
         },
         {
             "name": "benchmark_route_C_column_B",
             "value": benchmark_value,
             "source": benchmark_entry.get("source"),
             "verified": benchmark_entry.get("verified"),
+            "note": benchmark_entry.get("note"),
         },
     ]
 
@@ -125,6 +130,7 @@ def cost_per_tonne(year, quarter):
             "value": price_value,
             "source": price_entry.get("source"),
             "verified": price_entry.get("verified"),
+            "note": price_entry.get("note"),
         }
     )
 
