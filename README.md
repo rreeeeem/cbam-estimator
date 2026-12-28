@@ -1,4 +1,7 @@
 # CBAM cost estimator for Indian rebar (CN 7214 20 00)
+
+Live demo: https://cbam-estimator-qqbw3ftg34vcbcpcwjendp.streamlit.app/
+
 ![CBAM cost estimator screenshot](screenshot.png)
 
 ## What it is
